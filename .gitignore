@@ -1,0 +1,8 @@
+node_modules/
+.env
+
+backend/node_modules/
+ordering_system/node_modules/
+ordering_system/dist/
+
+.DS_Store
